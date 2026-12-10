@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 About Me<br><br>Hi, I'm Sumit Kumar, a student pursuing MDCE & DS.<br><br>🎓 Currently pursuing MDCE & DS.<br>💻 Passionate about Programming and Software Development.<br>🚀 Interested in building real-world projects and learning new technologies.<br>🌱 Continuously improving my coding and problem-solving skills.<br>🤝 Open to collaborating on interesting projects.<br>🎯 My goal is to become a skilled Software Developer.<br><br>"Learning, Building, and Growing Every Day!"
+👋 About Me<br><br>Hi, I'm Sumit Kumar, a student pursuing MDCE (Master Diploma in Computer Engineering) & DS (Data Science).<br><br>🎓 Currently pursuing MDCE & DS.<br>💻 Passionate about Programming and Software Development.<br>🚀 Interested in building real-world projects and learning new technologies.<br>🌱 Continuously improving my coding and problem-solving skills.<br>🤝 Open to collaborating on interesting projects.<br>🎯 My goal is to become a skilled Software Developer.<br><br>"Learning, Building, and Growing Every Day!"
 
 
 ## 🌐 Socials:
